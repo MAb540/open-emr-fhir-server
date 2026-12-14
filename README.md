@@ -1,4 +1,4 @@
-# Basic FHIR Server
+# Basic FHIR Facade Server On Top Of OpenEMR DB
 
 A **FHIR R4 REST server** (HAPI FHIR) backed by a Spring Boot application that
 exposes data from a legacy **OpenEMR MariaDB** schema as standards-based FHIR
