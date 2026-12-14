@@ -124,12 +124,3 @@ JOBRUNR_DASHBOARD_PORT=8001 \
 
 The FHIR API is then available at `http://localhost:8080/fhir/`.
 
-## Known limitations
-
-- `PatientResourceProviderIntegrationTest` is a Testcontainers test that fails
-  with `Table 'test.patient_data' doesn't exist` because no schema/structure
-  dump is provisioned for the container database. It is a pre-existing test gap,
-  unrelated to the resource implementations.
-- `BasicFhirServerApplicationTests` needs a reachable MariaDB at
-  `localhost:8320` (Hikari validates on startup and Hibernate resolves the
-  dialect from JDBC metadata). It only reads — no DDL or DML.
